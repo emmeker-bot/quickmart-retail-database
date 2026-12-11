@@ -55,3 +55,9 @@ quickmart-retail-store-database/
 
 ```
 
+
+
+# Author 
+
+[Andy Olisaemeka ===> emmeker@gmail.com]
+
